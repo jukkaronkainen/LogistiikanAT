@@ -1,0 +1,2 @@
+# LogistiikanAT
+Logistiikan ammattitutkintojen näyttöjen vastaanottoon sovellus
