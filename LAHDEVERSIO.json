@@ -1,0 +1,13 @@
+{
+  "sovellus": "Logistiikka-alan ammattitutkinnot",
+  "paketoitu": "2026-12-07",
+  "lahde": "https://github.com/rokka7854-commits/Logistiikka-alan-ammattitutkinnot",
+  "commit": "ba09035e3b15c83dd73950d91a3bf069889f1bf7",
+  "commit_aika": "2026-12-01T15:49:06+02:00",
+  "julkaisutapa": "GitHub Pages",
+  "pages_kansio": "/ (root)",
+  "muutokset": [
+    "Julkaisuhakemistoon sisältyy .nojekyll.",
+    "Lisätty tämä ASENNUS.txt ja LAHDEVERSIO.json; sovelluksen toiminnallisuutta ei muutettu."
+  ]
+}

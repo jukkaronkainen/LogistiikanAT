@@ -1,0 +1,44 @@
+﻿Logistiikka-alan ammattitutkinnot
+JULKAISUPAKETTI 7.12.2026
+
+Julkaisutapa: GitHub Pages
+Ehdotettu repositorion nimi: Logistiikka-alan-ammattitutkinnot
+Lähde: https://github.com/rokka7854-commits/Logistiikka-alan-ammattitutkinnot
+Lähdeversio: ba09035e3b15c83dd73950d91a3bf069889f1bf7
+Lähteen commit-aika: 2026-12-01T15:49:06+02:00
+
+
+
+GITHUB PAGES -JULKAISU
+1. Pura ZIP tietokoneelle.
+2. Luo uudelle GitHub-tilille uusi repositorio, esimerkiksi Logistiikka-alan-ammattitutkinnot.
+3. Lisää puretun kansion KOKO SISÄLTÖ repositorion juureen. Älä lisää ZIP-tiedostoa
+   tai ylimääräistä ulompaa kansiota. Säilytä alikansiot ja tiedostonimien kirjainkoko.
+   Voit käyttää GitHubin Add file → Upload files -toimintoa tai GitHub Desktopia.
+4. Tallenna tiedostot main-haaraan (Commit changes).
+5. Avaa Settings → Pages → Source: Deploy from a branch.
+6. Valitse Branch: main ja kansio: / (root). Paina Save.
+7. Kun julkaisu valmistuu, avaa Settings → Pages -sivun näyttämä osoite.
+   Tavallinen projektiosoite on https://UUSI-KAYTTAJATUNNUS.github.io/Logistiikka-alan-ammattitutkinnot/
+8. Avaa sovellus verkkoyhteydessä ja kokeile tallennusta sekä raporttia, jos sovellus
+   tarjoaa ne. Asenna PWA uudesta osoitteesta, jos selain tarjoaa asennustoiminnon.
+
+Oikea aloitustiedosto tässä paketissa: index.html.
+GitHubin julkaisulähdeohje: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+TIETOJEN SIIRTÄMINEN
+Paketti sisältää ohjelmatiedostot. Se ei sisällä selaimeen tallennettuja arviointeja,
+valokuvia, kuitteja tai muita käyttäjän tekemiä kirjauksia. Uuden GitHub-tilin osoite
+on eri selainalkuperä, joten vanhat paikalliset tiedot eivät siirry automaattisesti.
+Vie vanhasta sovelluksesta varmuuskopio/raportit ennen käyttöönottoa ja palauta ne
+uudessa sovelluksessa, jos sovellus tukee palautusta. Vanha sivusto säilyy ennallaan.
+
+PAKETIN TARKASTUS
+ZIP-rakenne ja mukana olevat tiedostot tarkistettu. Staattisista sovelluksista on
+tarkistettu paikalliset HTML-resurssiviittaukset ja JavaScriptin syntaksi.
+Kaikkien sovellusten toimintoja, ulkoisia palveluja tai uutta GitHub-julkaisua ei
+ole testattu selaimessa. Paketti säilyttää lähdeversion ominaisuudet ja rajoitukset.
+
+PAKETOINNIN MUUTOKSET
+- Julkaisuhakemistoon sisältyy .nojekyll.
+- Lisätty tämä ASENNUS.txt ja LAHDEVERSIO.json; sovelluksen toiminnallisuutta ei muutettu.
